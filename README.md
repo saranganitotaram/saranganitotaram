@@ -10,9 +10,7 @@ Over the past few semesters, I have developed projects ranging from desktop appl
 
 ## Education
 
-Bachelor of Science in Computer Science
-
-4th Semester Completed
+Bachelor of Science in Computer Science (In progress)
 
 ## Technical Skills
 
