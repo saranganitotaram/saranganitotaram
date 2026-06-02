@@ -96,3 +96,5 @@ My goal is to become a software engineer who builds reliable and practical softw
 **Name:** Totaram Sarangani
 
 **GitHub:** saranganitotaram
+
+**Email:** saranganitotaram2545@gmail.com
